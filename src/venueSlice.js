@@ -7,7 +7,7 @@ export const venueSlice = createSlice({
     {
       img: "",
       name: "Conference Room (Capacity:15)",
-      cost: 3500,
+      cost: 1500,
       quantity: 0,
     },
     {
@@ -19,19 +19,19 @@ export const venueSlice = createSlice({
     {
       img: "",
       name: "Presentation Room (Capacity:50)",
-      cost: 700,
+      cost: 3500,
       quantity: 0,
     },
     {
       img: "",
       name: "Large Meeting Room (Capacity:10)",
-      cost: 900,
+      cost: 1000,
       quantity: 0,
     },
     {
       img: "",
       name: "Small Meeting Room (Capacity:5)",
-      cost: 1100,
+      cost: 800,
       quantity: 0,
     },
   
