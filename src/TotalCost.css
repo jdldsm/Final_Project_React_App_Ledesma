@@ -1,40 +1,47 @@
 .pricing-app {
- margin-top: 20px;
- /* margin-left: 40vw; */
- width: 100vw;
- height: 100vh;
- display: flex;
- align-items: center;
- justify-content: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(to bottom right, #dfffe1, #f8fff9);
 }
-
 
 .display_box {
+  background-color: #f5fff7;
+  border-radius: 10px;
+  padding: 30px;
+  width: 700px;
+  box-shadow: 0 0 10px rgba(0, 80, 0, 0.2);
   text-align: center;
-  box-sizing: border-box;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-  border-radius: 15px;
-  background-color: white;
+}
+
+.header h3 {
+  color: #3e8a4e;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 45px;
+  font-weight: bold;
+  color: #357a38;
+}
+
+.render_items {
+  margin-top: 20px;
+}
+
+.table_item_data {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.table_item_data th {
+  background-color: #b4e6ba;
+  color: #2f6637;
+}
+
+.table_item_data td {
   color: #333;
-  margin: 0;
-  padding: 55px;
-  width: 80vw;
-}
-
-
-.pricing-app .preheading {
-  font-family: dosis, sans-serif;
-  text-transform: uppercase;
-  line-height: 1;
-  margin: 0;
-  /* padding: 0 0 10px; */
-  font-size: 25px;
-}
-
-.pricing-app h2 {
-  font-size: 60px;
-}
-
-.right {
-  margin-right: 0;
 }

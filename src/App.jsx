@@ -1,25 +1,21 @@
 import React, { useState } from "react";
 import "./App.css";
-import ConferenceEvent from "./ConferenceEvent";
+import PlantsEvent from "./PlantsEvent"; // ✅ Correct new import
 import AboutUs from "./AboutUs";
 
 function App() {
-  const [showVenue, setShowVenue] = useState(false);
-
-  const handleGetStarted = () => {
-    setShowVenue(true);
-  };
+  const [showShop, setShowShop] = useState(false);
 
   return (
     <>
       <header className="first_page">
         <div className="main_event">
           <div className="first_page_name_btn">
-            <h1 className="budget_heading">Conference Expense Planner</h1>
-            <p className="budget_sentence"> Plan your next major event with us!</p>
+            <h1 className="budget_heading">Household Plants Shopping Cart</h1>
+            <p className="budget_sentence">Bring nature closer to your home! </p>
             <div className="getstarted_btn">
-              <button onClick={() => handleGetStarted()} className="get-started-btn">
-                Get Started
+              <button onClick={() => setShowShop(true)} className="get-started-btn">
+                Start Shopping
               </button>
             </div>
           </div>
@@ -29,8 +25,8 @@ function App() {
         </div>
       </header>
 
-      <div className={`event-list-container ${showVenue ? 'visible' : ''}`}>
-        <ConferenceEvent />
+      <div className={`event-list-container ${showShop ? "visible" : ""}`}>
+        <PlantsEvent />
       </div>
     </>
   );
